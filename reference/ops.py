@@ -156,11 +156,11 @@ def matmul(a, b):
 
 
 def dot(a, b):
-    """Skalarni produkt dvaju vektora istog oblika (1×N ili N×1); rezultat (1×1)."""
+    """Kao np.dot: za 2D tenzore isto što i matmul."""
     _check_2d(a, b)
-    if a.shape != b.shape or 1 not in a.shape:
-        raise ValueError(f"dot: očekivana dva vektora istog oblika, dobiveni {a.shape} i {b.shape}")
-    return np.array([[np.dot(a.ravel(), b.ravel())]], dtype=np.result_type(a, b))
+    if a.shape[1] != b.shape[0]:
+        raise ValueError(f"dot: nekompatibilni oblici {a.shape} i {b.shape}")
+    return np.dot(a, b)
 
 
 # --- redukcije ---------------------------------------------------------------

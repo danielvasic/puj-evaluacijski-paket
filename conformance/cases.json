@@ -1599,42 +1599,42 @@
    ]
   },
   {
-   "id": "dot_1x9",
+   "id": "dot_1x9_9x1",
    "op": "dot",
    "inputs": [
-    "cases/dot_1x9__in0.npy",
-    "cases/dot_1x9__in1.npy"
+    "cases/dot_1x9_9x1__in0.npy",
+    "cases/dot_1x9_9x1__in1.npy"
    ],
    "args": {},
-   "expected": "cases/dot_1x9__expected.npy",
+   "expected": "cases/dot_1x9_9x1__expected.npy",
    "shape": [
     1,
     1
    ]
   },
   {
-   "id": "dot_9x1",
+   "id": "dot_9x1_1x9",
    "op": "dot",
    "inputs": [
-    "cases/dot_9x1__in0.npy",
-    "cases/dot_9x1__in1.npy"
+    "cases/dot_9x1_1x9__in0.npy",
+    "cases/dot_9x1_1x9__in1.npy"
    ],
    "args": {},
-   "expected": "cases/dot_9x1__expected.npy",
+   "expected": "cases/dot_9x1_1x9__expected.npy",
    "shape": [
-    1,
-    1
+    9,
+    9
    ]
   },
   {
-   "id": "dot_1x1031",
+   "id": "dot_1x1031_1031x1",
    "op": "dot",
    "inputs": [
-    "cases/dot_1x1031__in0.npy",
-    "cases/dot_1x1031__in1.npy"
+    "cases/dot_1x1031_1031x1__in0.npy",
+    "cases/dot_1x1031_1031x1__in1.npy"
    ],
    "args": {},
-   "expected": "cases/dot_1x1031__expected.npy",
+   "expected": "cases/dot_1x1031_1031x1__expected.npy",
    "shape": [
     1,
     1

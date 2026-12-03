@@ -40,7 +40,8 @@ Manifest je generiran na referentnom računalu. Na drugom procesoru ili s drugom
 
 - Sve datoteke su `.npy` verzije 1.0: `float32`, little-endian, redoslijed po redovima, uvijek 2D.
 - Cijeli brojevi (oznake MNIST-a, indeksi trokuta, rezultat `argmax`) zapisani su kao `float32` i točni su do 2^24.
-- Skalarni rezultat (ukupna suma, `max`, `dot`) ima oblik (1, 1). Redukcija po osi 0 daje (1, N), a po osi 1 daje (M, 1).
+- Skalarni rezultat (ukupna suma, `max`) ima oblik (1, 1). Redukcija po osi 0 daje (1, N), a po osi 1 daje (M, 1).
+- `dot` znači isto što i `np.dot`: za 2D tenzore isto što i `matmul`, pa (1×N) · (N×1) daje (1, 1).
 - `rand(seed)` se ne uspoređuje s NumPyjem, jer generatori slučajnih brojeva nisu isti.
 - Greška je `e = max|x − ref| / max|ref|`, a pogrešan oblik ili NaN znače pad.
 

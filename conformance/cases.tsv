@@ -113,9 +113,9 @@ matmul_33x17_17x65	matmul	cases/matmul_33x17_17x65__in0.npy,cases/matmul_33x17_1
 matmul_64x64_64x64	matmul	cases/matmul_64x64_64x64__in0.npy,cases/matmul_64x64_64x64__in1.npy	-	cases/matmul_64x64_64x64__expected.npy
 matmul_130x257_257x129	matmul	cases/matmul_130x257_257x129__in0.npy,cases/matmul_130x257_257x129__in1.npy	-	cases/matmul_130x257_257x129__expected.npy
 matmul_1000x4_4x4	matmul	cases/matmul_1000x4_4x4__in0.npy,cases/matmul_1000x4_4x4__in1.npy	-	cases/matmul_1000x4_4x4__expected.npy
-dot_1x9	dot	cases/dot_1x9__in0.npy,cases/dot_1x9__in1.npy	-	cases/dot_1x9__expected.npy
-dot_9x1	dot	cases/dot_9x1__in0.npy,cases/dot_9x1__in1.npy	-	cases/dot_9x1__expected.npy
-dot_1x1031	dot	cases/dot_1x1031__in0.npy,cases/dot_1x1031__in1.npy	-	cases/dot_1x1031__expected.npy
+dot_1x9_9x1	dot	cases/dot_1x9_9x1__in0.npy,cases/dot_1x9_9x1__in1.npy	-	cases/dot_1x9_9x1__expected.npy
+dot_9x1_1x9	dot	cases/dot_9x1_1x9__in0.npy,cases/dot_9x1_1x9__in1.npy	-	cases/dot_9x1_1x9__expected.npy
+dot_1x1031_1031x1	dot	cases/dot_1x1031_1031x1__in0.npy,cases/dot_1x1031_1031x1__in1.npy	-	cases/dot_1x1031_1031x1__expected.npy
 sum_all_7x5	sum	cases/sum_all_7x5__in0.npy	-	cases/sum_all_7x5__expected.npy
 sum_axis0_7x5	sum	cases/sum_axis0_7x5__in0.npy	axis=0	cases/sum_axis0_7x5__expected.npy
 sum_axis1_7x5	sum	cases/sum_axis1_7x5__in0.npy	axis=1	cases/sum_axis1_7x5__expected.npy

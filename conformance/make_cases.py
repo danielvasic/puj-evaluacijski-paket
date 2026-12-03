@@ -103,8 +103,11 @@ def build():
                  ((8, 1), (1, 8)), ((33, 17), (17, 65)), ((64, 64), (64, 64)),
                  ((130, 257), (257, 129)), ((1000, 4), (4, 4))]:
         case(f"matmul_{shape_tag(a)}_{shape_tag(b)}", "matmul", [uniform(a), uniform(b)])
+    # dot je np.dot: za 2D isto što i matmul. Drugi ulaz ima isti broj elemenata kao
+    # prije, pa se ulazi ostalih testova ne mijenjaju.
     for s in [(1, 9), (9, 1), (1, 1031)]:
-        case(f"dot_{shape_tag(s)}", "dot", [uniform(s), uniform(s)])
+        t = s[::-1]
+        case(f"dot_{shape_tag(s)}_{shape_tag(t)}", "dot", [uniform(s), uniform(t)])
 
     for op in ("sum", "mean", "max", "min", "argmax"):
         for s in [(7, 5), (1, 9), (9, 1), big]:
